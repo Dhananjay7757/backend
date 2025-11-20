@@ -1,0 +1,2 @@
+# This file will store registered users in a simple CSV format: full_name,email,username,password
+# In production, use a database and never store plain passwords!
